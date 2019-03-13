@@ -1,1 +1,1 @@
-Welcome to the yoonsoi.github.io wiki!
+yoonsoi.github.io
