@@ -1,1 +1,1 @@
-1. [Hello world](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-Hello-world)
+1. [스칼라배우기 1. Hello World](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-Hello-world)
