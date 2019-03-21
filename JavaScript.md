@@ -1,1 +1,1 @@
-1.
+1.[print() 사용하기](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8)
