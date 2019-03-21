@@ -3,3 +3,4 @@ study
 * [algorithm](https://github.com/yoonsoi/yoonsoi.github.io/wiki/Algorithm)
 * [Java](https://github.com/yoonsoi/yoonsoi.github.io/wiki/Java)
 * [Spring-Boot](https://github.com/yoonsoi/yoonsoi.github.io/wiki/Spring-Boot)
+* [JavaScript](https://github.com/yoonsoi/yoonsoi.github.io/wiki/JavaScript)
