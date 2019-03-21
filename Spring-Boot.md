@@ -1,1 +1,2 @@
 1. [Spring-Boot 이해하기](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-Spring-Boot)
+2. [Spring-Boot 시작하기(1)](https://github.com/yoonsoi/yoonsoi.github.io/wiki/2.-%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0(1))
