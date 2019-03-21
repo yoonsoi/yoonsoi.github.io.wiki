@@ -1,1 +1,1 @@
-1. [Spring-Boot](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-Spring-Boot)
+1. [Spring-Boot 이해하기](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-Spring-Boot)
