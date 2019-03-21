@@ -5,3 +5,4 @@ study
 * [Spring-Boot](https://github.com/yoonsoi/yoonsoi.github.io/wiki/Spring-Boot)
 * [JavaScript](https://github.com/yoonsoi/yoonsoi.github.io/wiki/JavaScript)
 * [Spring Framework](https://github.com/yoonsoi/yoonsoi.github.io/wiki/Spring)
+* [AI](https://github.com/yoonsoi/yoonsoi.github.io/wiki/AI)
