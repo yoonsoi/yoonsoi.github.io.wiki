@@ -1,1 +1,1 @@
-1. 영상인식기술 
+1. [영상인식기술](https://github.com/yoonsoi/yoonsoi.github.io/wiki/1.-%EC%98%81%EC%83%81%EC%9D%B8%EC%8B%9D%EA%B8%B0%EC%88%A0)
