@@ -2,3 +2,4 @@
 2. [React VS AngularJS](https://github.com/yoonsoi/yoonsoi.github.io/wiki/2.-React-VS-AngularJS)
 3. [가상 DOM ](https://github.com/yoonsoi/yoonsoi.github.io/wiki/3.-%EA%B0%80%EC%83%81-DOM)
 4. [엘리먼트 & 클래스 컴포넌트](https://github.com/yoonsoi/yoonsoi.github.io/wiki/4.-%EC%97%98%EB%A6%AC%EB%A8%BC%ED%8A%B8-&-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%ED%81%B4%EB%9E%98%EC%8A%A4)
+5. [React 속성 props ](https://github.com/yoonsoi/yoonsoi.github.io/wiki/5.-React-%EC%86%8D%EC%84%B1)
